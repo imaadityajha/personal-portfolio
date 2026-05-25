@@ -91,6 +91,17 @@ const projects = [
       { label: 'Live Demo', href: 'https://personal-ai-assistant-sepia.vercel.app/' },
       { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
     ]
+  },
+  {
+    title: 'Bill Desk',
+    status: 'Live Project',
+    description: 'A live billing and payment-focused web project designed to support smoother account flows, transaction handling, and practical user interaction.',
+    tags: ['Billing System', 'Web App', 'Transactions'],
+    url: 'https://bill-desk-mld7.onrender.com/signup',
+    links: [
+      { label: 'Live Demo', href: 'https://bill-desk-mld7.onrender.com/signup' },
+      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
+    ]
   }
 ];
 
