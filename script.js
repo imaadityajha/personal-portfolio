@@ -60,17 +60,6 @@ const projects = [
     ]
   },
   {
-    title: 'Blogging Platform',
-    status: 'Completed',
-    description: 'A content management focused project built to make writing, managing, and presenting posts smooth and practical.',
-    tags: ['Content Management', 'Frontend', 'CRUD'],
-    url: 'https://github.com/PoluSuraj',
-    links: [
-      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' },
-      { label: 'Contact for Demo', href: '#contact' }
-    ]
-  },
-  {
     title: 'Excel Analysis Tool',
     status: 'Live Project',
     description: 'A utility-focused project for transforming spreadsheet data into clearer analysis and more useful insights.',
