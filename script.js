@@ -49,6 +49,17 @@ const projects = [
     ]
   },
   {
+    title: 'Bill Desk',
+    status: 'Live Project',
+    description: 'A live billing and payment-focused web project designed to support smoother account flows, transaction handling, and practical user interaction.',
+    tags: ['Billing System', 'Web App', 'Transactions'],
+    url: 'https://bill-desk-mld7.onrender.com/signup',
+    links: [
+      { label: 'Live Demo', href: 'https://bill-desk-mld7.onrender.com/signup' },
+      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
+    ]
+  },
+  {
     title: 'Blogging Platform',
     status: 'Completed',
     description: 'A content management focused project built to make writing, managing, and presenting posts smooth and practical.',
@@ -92,17 +103,6 @@ const projects = [
       { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
     ]
   },
-  {
-    title: 'Bill Desk',
-    status: 'Live Project',
-    description: 'A live billing and payment-focused web project designed to support smoother account flows, transaction handling, and practical user interaction.',
-    tags: ['Billing System', 'Web App', 'Transactions'],
-    url: 'https://bill-desk-mld7.onrender.com/signup',
-    links: [
-      { label: 'Live Demo', href: 'https://bill-desk-mld7.onrender.com/signup' },
-      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
-    ]
-  }
 ];
 
 const certifications = [
