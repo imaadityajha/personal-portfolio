@@ -1260,6 +1260,10 @@ img {
   display: none;
 }
 
+.hidden-field {
+  display: none;
+}
+
 
 @keyframes pulseGrid {
   0%, 100% {
@@ -1297,5 +1301,10 @@ img {
   50% {
     transform: translateY(-8px);
   }
+}
+
+.contact-card button:disabled {
+  cursor: wait;
+  opacity: 0.65;
 }
 

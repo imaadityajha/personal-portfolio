@@ -38,36 +38,25 @@ const skills = [
 
 const projects = [
   {
-    title: 'Secure Voting System',
+    title: 'Currency Converter',
     status: 'Live Project',
-    description: 'A live web project focused on secure voting workflows, cleaner interaction flow, and dependable user actions for a sensitive system.',
-    tags: ['Security', 'Web Application', 'System Design'],
-    url: 'https://secure-voting-system-two.vercel.app',
+    description: 'Built a real-time currency converter using live exchange rate APIs.Focused on clean UI, responsiveness, and accurate data handling.',
+    tags: ['Web Application', 'Full- Stack', 'API Integration'],
+    url: 'https://currenzo.vercel.app/',
     links: [
-      { label: 'Live Demo', href: 'https://secure-voting-system-two.vercel.app' },
-      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
+      { label: 'Live Demo', href: 'https://currenzo.vercel.app/' },
+      { label: 'GitHub Profile', href: 'https://github.com/imaadityajha' }
     ]
   },
   {
-    title: 'Bill Desk',
+    title: 'Fitness Website',
     status: 'Live Project',
-    description: 'A live billing and payment-focused web project designed to support smoother account flows, transaction handling, and practical user interaction.',
-    tags: ['Billing System', 'Web App', 'Transactions'],
-    url: 'https://bill-desk-mld7.onrender.com/signup',
+    description: 'Set up JWT-based authentication to provide secure, role-based access for users and trainers to fitness-related features.',
+    tags: ['Fitness System', 'Web App', 'Tracking'],
+    url: 'https://fitness-website-azure-pi.vercel.app/',
     links: [
-      { label: 'Live Demo', href: 'https://bill-desk-mld7.onrender.com/signup' },
-      { label: 'GitHub Profile', href: 'https://github.com/PoluSuraj' }
-    ]
-  },
-  {
-    title: 'Excel Analysis Tool',
-    status: 'Live Project',
-    description: 'A utility-focused project for transforming spreadsheet data into clearer analysis and more useful insights.',
-    tags: ['Data Analysis', 'Visualization', 'Productivity'],
-    url: 'https://polusuraj.github.io/Excel-Analysis-Tool/',
-    links: [
-      { label: 'Live Demo', href: 'https://polusuraj.github.io/Excel-Analysis-Tool/' },
-      { label: 'GitHub Repo', href: 'https://github.com/PoluSuraj/Excel-Analysis-Tool' }
+      { label: 'Live Demo', href: 'https://fitness-website-azure-pi.vercel.app/' },
+      { label: 'GitHub Profile', href: 'https://github.com/imaadityajha' }
     ]
   },
   {
@@ -100,115 +89,109 @@ const certifications = [
     issuer: 'HackerRank',
     description: 'Focused on logic building and coding fundamentals.',
     tags: ['Algorithms', 'Logic'],
-    href: 'https://www.hackerrank.com/certificates/41fb7bbe45f3'
+    href: 'https://www.hackerrank.com/certificates/b521cc89aa48'
   },
   {
     title: 'Problem Solving (Intermediate)',
     issuer: 'HackerRank',
     description: 'Applied coding skills to more structured problem patterns.',
     tags: ['Intermediate', 'Coding'],
-    href: 'https://www.hackerrank.com/certificates/6a11c07a4673'
+    href: 'https://www.hackerrank.com/certificates/319e959f6ea3'
   },
   {
-    title: 'Python (Basic)',
+    title: 'CSS (Basic)',
     issuer: 'HackerRank',
-    description: 'Validated Python basics and coding familiarity.',
-    tags: ['Python', 'Programming'],
-    href: 'https://www.hackerrank.com/certificates/23768c792a8c'
+    description: 'Validated styling fundamentals for responsive and structured UIs.',
+    tags: ['CSS', 'Styling'],
+    href: 'https://www.hackerrank.com/certificates/ae4a59ad334f'
   },
   {
     title: 'JavaScript (Basic)',
     issuer: 'HackerRank',
     description: 'Verified JavaScript fundamentals for web programming.',
     tags: ['JavaScript', 'Basics'],
-    href: 'https://www.hackerrank.com/certificates/37b2cf1a60ea'
+    href: 'https://www.hackerrank.com/certificates/01ffb8532db6'
   },
   {
     title: 'SQL (Basic)',
     issuer: 'HackerRank',
     description: 'Validated foundational SQL knowledge and querying skills.',
     tags: ['SQL', 'Database'],
-    href: 'https://www.hackerrank.com/certificates/bff15beeb6cc'
+    href: 'https://www.hackerrank.com/certificates/9b9a838e1329'
   },
   {
     title: 'R (Intermediate)',
     issuer: 'HackerRank',
     description: 'Demonstrated intermediate analytical programming skills using R.',
     tags: ['R', 'Analytics'],
-    href: 'https://www.hackerrank.com/certificates/22fda7aed7ff'
+    href: 'https://www.hackerrank.com/certificates/856825ab5854'
   },
   {
-    title: 'CSS (Basic)',
-    issuer: 'HackerRank',
-    description: 'Validated styling fundamentals for responsive and structured UIs.',
-    tags: ['CSS', 'Frontend'],
-    href: 'https://www.hackerrank.com/certificates/0718f16e8809'
+    title: 'Introduction to Internet Of Things (IoT)',
+    issuer: 'NPTEL',
+    description: 'An introductory course offered by NPTEL covering foundational concepts, architecture, sensors, and applications of the Internet of Things (IoT).',
+    tags: ['IoT', 'Sensors'],
+    href: 'https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs44/Course/NPTEL25CS44S25750013204348101.pdf'
   },
   {
-    title: 'SQL (Intermediate)',
-    issuer: 'HackerRank',
-    description: 'Showed stronger ability in querying structured relational data.',
-    tags: ['SQL', 'Intermediate'],
-    href: 'https://www.hackerrank.com/certificates/ad303a86898a'
+    title: 'Cloud Computing',
+    issuer: 'NPTEL',
+    description: 'Showed stronger ability in service models (IaaS, PaaS, SaaS) of cloud computin.',
+    tags: ['CloudArchitecture', 'CloudServices'],
+    href: 'https://archive.nptel.ac.in/content/noc/NOC24/SEM2/Ecertificates/106/noc24-cs118/Course/NPTEL24CS118S105680020503886433.pdf'
   },
   {
-    title: 'SQL (Advanced)',
-    issuer: 'HackerRank',
-    description: 'Validated deeper SQL proficiency for complex query scenarios.',
-    tags: ['SQL', 'Advanced'],
-    href: 'https://www.hackerrank.com/certificates/9a7744bf098a'
+    title: 'CPA: Programming Essentials in C++',
+    issuer: 'C++ Institute',
+    description: 'coding tasks related to the basics of programming in the C++ language',
+    tags: ['C++', 'Programming'],
+    href: 'https://drive.google.com/file/d/1g6vmybiHKWV5awnvmCN3avQmDpthSkFk/view?usp=sharing'
   },
-  {
-    title: 'JavaScript (Intermediate)',
-    issuer: 'HackerRank',
-    description: 'Demonstrated stronger JavaScript knowledge and implementation ability.',
-    tags: ['JavaScript', 'Frontend'],
-    href: 'https://www.hackerrank.com/certificates/cb65b32b68c1'
-  },
-  {
-    title: 'Node (Basic)',
-    issuer: 'HackerRank',
-    description: 'Certified Node.js basics for server-side JavaScript workflows.',
-    tags: ['Node.js', 'Backend'],
-    href: 'https://www.hackerrank.com/certificates/fdb1c6f85474'
-  },
+  
 ];
 
 const licenses = [
   {
-    title: 'Accenture North America - Data Analytics and Visualization',
-    issuer: 'Forage',
-    description: 'Experience-based certification in analytics, storytelling, and business-oriented data interpretation.',
-    tags: ['Analytics', 'Visualization'],
-    href: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/T6kdcdKSTfg2aotxT/hzmoNKtzvAzXsEqx8_T6kdcdKSTfg2aotxT_hfbYN5TPTRuWv8fwm_1732455571319_completion_certificate.pdf'
+    title: 'Integrating Generative AI into Business Strategy',
+    issuer: 'LinkedIn Learning',
+    description: 'This course explores how to effectively leverage generative artificial intelligence to drive organizational growth, innovation, and competitive advantage.',
+    tags: ['GenerativeAI', 'Strategy'],
+    href: 'https://www.linkedin.com/learning/certificates/45be3faa8ee1fb4e2923c46c4b76832fe34cc757b723ff1bc00b7736bec1e9f6?trk=share_certificate'
+  },
+   {
+    title: 'Data-Backed Decision Making',
+    issuer: 'LinkedIn Learning',
+    description: 'Learned deeply about Data Collection & Aggregation, Analysis & Interpretation & Implementation & Measurement.',
+    tags: ['Analytics', 'BusinessIntelligence'],
+    href: 'https://www.linkedin.com/learning/certificates/a0c847c63926ffc027af1a414c276cabe7adea75032083a639d522a6c7ee5ce5?trk=share_certificate'
   },
   {
-    title: 'Accenture UK - Strategy Consulting',
-    issuer: 'Forage',
-    description: 'Built understanding of structured consulting, planning, and business problem solving.',
-    tags: ['Strategy', 'Consulting'],
-    href: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ovyvuqqNRQKBjNxbj/vZSN6eoncQtCPYbqz_ovyvuqqNRQKBjNxbj_hfbYN5TPTRuWv8fwm_1732387707412_completion_certificate.pdf'
+    title: 'Progra001: Java Programming Fundamentals',
+    issuer: 'edX - Universidad Galileo',
+    description: 'Built understanding of Java Fundamentals , OOPs Principles, and problem solving.',
+    tags: ['Java', 'Programming'],
+    href: 'https://courses.edx.org/certificates/1a274e038efd427685c02148d10d4475'
   },
   {
-    title: 'GE Aerospace - Explore Engineering',
-    issuer: 'Forage',
-    description: 'Explored engineering thinking, technical communication, and real-world industry workflows.',
-    tags: ['Engineering', 'Industry'],
-    href: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ay2tsYxaTif7Nt6z7/pLsGxMKDGpsQWt6zZ_ay2tsYxaTif7Nt6z7_hfbYN5TPTRuWv8fwm_1732453008471_completion_certificate.pdf'
+    title: 'NDG Linux Essentials',
+    issuer: 'Network Development Group',
+    description: 'Explored Linux operating system, Have demonstrated the ability to navigate a Linux system, and Linux security and file permissions.',
+    tags: ['Engineering', 'Operating System'],
+    href: 'https://drive.google.com/file/d/15MZXiI7RDFY0ZsHwNQB7dTAhj8MZ6VgU/view?usp=sharing'
   },
   {
     title: 'Cryptography',
     issuer: 'Coursera',
     description: 'Explored core concepts behind secure systems and encrypted communication.',
     tags: ['Security', 'Theory'],
-    href: 'https://www.coursera.org/account/accomplishments/verify/QL2YJEQK67FW'
+    href: 'https://www.coursera.org/account/accomplishments/verify/L8O1UVX9PJQB'
   },
   {
     title: 'Validate HTML Forms with JavaScript and HTML',
     issuer: 'Coursera Project Network',
     description: 'Hands-on practice building more reliable and user-friendly web forms.',
     tags: ['Forms', 'Validation'],
-    href: 'https://www.coursera.org/account/accomplishments/verify/HPTO5VX3VZRN'
+    href: 'http://coursera.org/account/accomplishments/verify/6YU5MGNOXKYG'
   }
 ];
 
@@ -231,6 +214,7 @@ const openHireModalButton = document.getElementById('openHireModal');
 const jumpToContact = document.getElementById('jumpToContact');
 const hireForm = document.getElementById('hireForm');
 const formStatus = document.getElementById('formStatus');
+const sendRequestButton = document.getElementById('sendRequestButton');
 const certTabs = Array.from(document.querySelectorAll('[data-cert-tab]'));
 const allNavLinks = navLinks.concat(mobileLinks);
 
@@ -545,24 +529,35 @@ function setupNavigation() {
 
 async function handleFormSubmit(event) {
   event.preventDefault();
+
   const formData = new FormData(hireForm);
+  if (formData.get('botcheck')) {
+    return;
+  }
+
+  sendRequestButton.disabled = true;
+  sendRequestButton.textContent = 'Sending...';
   formStatus.textContent = 'Sending your request...';
 
   try {
     const response = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(Object.fromEntries(formData.entries()))
     });
 
-    if (!response.ok) {
-      throw new Error('Request failed');
+    const result = await response.json();
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || 'Request failed');
     }
 
     hireForm.reset();
     formStatus.textContent = 'Request sent successfully. I will get back to you soon.';
   } catch (error) {
     formStatus.textContent = 'Message failed to send. Please try again in a moment.';
+  } finally {
+    sendRequestButton.disabled = false;
+    sendRequestButton.textContent = 'Send Request';
   }
 }
 
