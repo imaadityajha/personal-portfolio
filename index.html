@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Er. Suraj Kumar portfolio showcasing completed engineering credentials, web development projects, certifications, and contact details.">
+  <title>Er. Aaditya Jha | Computer Engineer Portfolio</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20260502">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home">Er. Aaditya Jha</a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#certifications">Certifications</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="button button-ghost" href="Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobileMenu" aria-label="Mobile">
+        <a class="mobile-link" href="#home">Home</a>
+        <a class="mobile-link" href="#about">About</a>
+        <a class="mobile-link" href="#education">Education</a>
+        <a class="mobile-link" href="#skills">Skills</a>
+        <a class="mobile-link" href="#projects">Projects</a>
+        <a class="mobile-link" href="#certifications">Certifications</a>
+        <a class="mobile-link" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" id="greeting">Welcome</p>
+            <span class="hero-badge">Computer Engineer • Web Developer • Open to Work</span>
+            <h1>Building futuristic web systems with engineering logic, clean interfaces, and secure digital thinking.</h1>
+            <p class="hero-text">
+              I am Er. Aaditya Jha, a Computer Engineering graduate passionate about building modern web platforms, interactive interfaces, and secure digital products that feel smooth, responsive, and reliable in real use.
+            </p>
+            <p class="hero-subtext">
+              From frontend interfaces to database-backed features and secure workflows, I enjoy turning ideas into practical systems with strong usability, performance, and engineering clarity.
+            </p>
+            <div class="hero-console reveal">
+              <span class="console-label">System Snapshot</span>
+              <div class="console-grid">
+                <span>Discipline: Computer Engineering</span>
+                <span>Stack: HTML / CSS / JS / MySQL</span>
+                <span>Mode: Building secure web systems</span>
+                <span>Status: Open to jobs, internships, and project opportunities</span>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">View Projects</a>
+              <button class="button button-secondary" type="button" id="openHireModal">Hire Me</button>
+            </div>
+            <div class="hero-meta">
+              <div class="meta-card">
+                <span class="meta-label">Role</span>
+                <strong>Computer Engineer</strong>
+              </div>
+              <div class="meta-card">
+                <span class="meta-label">Focus</span>
+                <strong>Web Systems, UI, Databases, Security</strong>
+              </div>
+              <div class="meta-card">
+                <span class="meta-label">Availability</span>
+                <strong>Open to jobs and internships</strong>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="photo-halo"></div>
+            <div class="photo-frame">
+              <img src="me.jpeg" alt="Portrait of Er. Aaditya Jha">
+            </div>
+            <div class="floating-card card-one">
+              <span>Engineering approach</span>
+              <strong>Build, test, improve</strong>
+            </div>
+            <div class="floating-card card-two">
+              <span>Featured live project</span>
+              <strong>AI Learning Assistant</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights section reveal">
+        <div class="container stats-grid">
+          <article class="stat-card">
+            <strong>3+</strong>
+            <span>Internship experiences</span>
+          </article>
+          <article class="stat-card">
+            <strong>16+</strong>
+            <span>Technical certifications</span>
+          </article>
+          <article class="stat-card">
+            <strong>4+</strong>
+            <span>Featured web projects</span>
+          </article>
+          <article class="stat-card">
+            <strong id="liveDate">Live now</strong>
+            <span>Live local timestamp</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Combining computer engineering thinking with modern web experiences and practical problem solving.</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              I am a Registered Computer Engineer with Nepal Engineering Council (NEC) who enjoys turning ideas into polished digital systems. My work focuses on clean interfaces, responsive layouts, secure workflows, and practical engineering thinking.
+            </p>
+            <p>
+              During internships with BrainOvision Solutions and InternPe, I worked with Angular, MySQL, JavaScript, and modern web tools while learning how to deliver products that solve real user needs
+              with smoother flows and better implementation quality.
+            </p>
+            <p>
+              My project experience includes an e-commerce website, a currency converter, and a fitness tracking web application and AI Driven Smart Personalized Learning Assistant.These builds helped me grow in UI alignment, feature architecture, data handling, and secure
+              workflow design.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="education section" id="education">
+        <div class="container">
+          <div class="section-heading reveal section-heading-center">
+            <p class="eyebrow">Education</p>
+            <h2>Academic foundation shaped by computer engineering, structured learning, and practical implementation.</h2>
+          </div>
+          <div class="education-grid">
+            <article class="education-card reveal">
+              <span class="education-badge">Completed Degree</span>
+              <h3>Completed Bachelors in Computer Engineering</h3>
+              <p class="education-place">Aditya Engineering College, Surampalem (A.P.) India • B.Tech</p>
+              <p>Completed an engineering degree with a focus on software engineering, database systems, problem solving, secure workflows, and practical project-based learning.</p>
+            </article>
+            <article class="education-card reveal">
+              <span class="education-badge">Class XII</span>
+              <h3>Class XII / Intermediate Education</h3>
+              <p class="education-place">Viswa Niketan Secondary School, Kathmandu Nepal • Class XII</p>
+              <p>Built the academic foundation that supported my completed engineering degree through mathematics, analytical reasoning, and science-focused learning in 12th standard.</p>
+            </article>
+            <article class="education-card reveal">
+              <span class="education-badge">Class X</span>
+              <h3>Class X / Secondary Education</h3>
+              <p class="education-place">Shree Juddha Secondary School, Gaur Nepal • Class X</p>
+              <p>Developed discipline, core fundamentals, and early technical curiosity during 10th standard that later shaped my engineering and web development journey.</p>
+            </article>
+            <article class="education-card reveal">
+              <span class="education-badge">Academic Strength</span>
+              <h3>Applied Technical Learning</h3>
+              <p class="education-place">Projects, Internships, and Certifications</p>
+              <p>Built real projects and completed technical certifications alongside coursework to strengthen my implementation skills beyond theory.</p>
+            </article>
+            <article class="education-card reveal">
+              <span class="education-badge">Professional Status</span>
+              <h3>Registered Computer Engineer</h3>
+              <p>Register Licenced Engineer with Nepal Engineering Council (NEC).</p>
+            </article>
+            <article class="education-card reveal">
+              <span class="education-badge">Career Goal</span>
+              <h3>Open for Jobs</h3>
+              <p class="education-place">Entry-Level Software and Web Roles</p>
+              <p>Actively seeking job opportunities where I can contribute through fast learning, clean implementation, and a strong engineering mindset.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal section-heading-center">
+            <p class="eyebrow">Skills</p>
+            <h2>Core engineering skills I use to design, build, and improve software systems.</h2>
+          </div>
+          <div class="skill-grid" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal section-heading-center">
+            <p class="eyebrow">Projects</p>
+            <h2>Projects that reflect my work across secure systems, web applications, analytics, and interface quality.</h2>
+          </div>
+          <div class="project-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section class="certifications section" id="certifications">
+        <div class="container">
+          <div class="section-heading reveal section-heading-center">
+            <p class="eyebrow">Certifications</p>
+            <h2>Verified skills in web development, analytics, problem solving, and industry learning programs.</h2>
+          </div>
+          <div class="cert-tabs reveal">
+            <button class="cert-tab is-active" type="button" data-cert-tab="certifications">Certifications</button>
+            <button class="cert-tab" type="button" data-cert-tab="licenses">Licenses</button>
+          </div>
+          <div class="cert-grid" id="certificationsGrid"></div>
+          <div class="cert-grid hidden-grid" id="licensesGrid"></div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build meaningful software together.</h2>
+            <p>
+              I’m open to job opportunities, internships, freelance work, and collaborative engineering roles where I can
+              contribute with strong implementation, fast learning, and steady problem solving.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:aadityajha2022@gmail.com"><i class="ri-mail-line"></i>Email</a>
+              <a href="https://www.linkedin.com/in/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-linkedin-line"></i>LinkedIn</a>
+              <a href="https://github.com/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-github-line"></i>GitHub</a>
+              <a href="https://linktr.ee/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-links-line"></i>Reference</a>
+            </div>
+          </div>
+          <form class="contact-card reveal" id="hireForm">
+            <input type="hidden" name="access_key" value="4ee281b3-d447-470c-9ff0-de8bc6212c82">
+            <input type="hidden" name="subject" value="New portfolio contact request">
+            <input type="hidden" name="from_name" value="Portfolio Contact Form">
+            <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="your@email.com" required>
+            </label>
+            <label>
+              <span>Project Details</span>
+              <textarea name="message" rows="5" placeholder="Tell me about the role or project" required></textarea>
+            </label>
+            <button class="button button-primary button-full" type="submit" id="sendRequestButton">Send Request</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>&copy; 2026 imaadityajha. All rights reserved.</p>
+        <p id="dateTime"></p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal" id="hireModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal="true" aria-label="Close modal">
+        <i class="ri-close-line"></i>
+      </button>
+      <p class="eyebrow">Quick Connect</p>
+      <h3 id="modalTitle">Start a conversation</h3>
+      <p>
+        If you would like to discuss a job opportunity, project, or collaboration, use the contact form below on this page,
+        and I will get back to you.
+      </p>
+      <a class="button button-primary button-full" href="#contact" id="jumpToContact">Go to Contact Form</a>
+    </div>
+  </div>
+
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Back to top">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <script src="script.js?v=20260502"></script>
+</body>
+</html>
