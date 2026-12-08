@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A photo gallery for Er. Aaditya Jha.">
+  <title>Gallery | Er. Aaditya Jha</title>
+  <link rel="icon" type="image/png" href="Favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261208-gallery-viewer">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html#home">Er. Aaditya Jha</a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html#home">Home</a>
+          <a class="nav-link" href="index.html#about">About</a>
+          <a class="nav-link" href="index.html#education">Education</a>
+          <a class="nav-link" href="index.html#skills">Skills</a>
+          <a class="nav-link" href="index.html#projects">Projects</a>
+          <a class="nav-link active" href="gallery.html" aria-current="page">Gallery</a>
+          <a class="nav-link" href="links.html">Links</a>
+          <a class="nav-link" href="index.html#certifications">Certifications</a>
+          <a class="nav-link" href="index.html#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="button button-ghost theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="true" title="Switch to light mode">
+            <i class="ri-sun-line" aria-hidden="true"></i>
+            <span>Light mode</span>
+          </button>
+          <a class="button button-ghost" href="Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobileMenu" aria-label="Mobile">
+        <a class="mobile-link" href="index.html#home">Home</a>
+        <a class="mobile-link" href="index.html#about">About</a>
+        <a class="mobile-link" href="index.html#education">Education</a>
+        <a class="mobile-link" href="index.html#skills">Skills</a>
+        <a class="mobile-link" href="index.html#projects">Projects</a>
+        <a class="mobile-link active" href="gallery.html" aria-current="page">Gallery</a>
+        <a class="mobile-link" href="links.html">Links</a>
+        <a class="mobile-link" href="index.html#certifications">Certifications</a>
+        <a class="mobile-link" href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <header class="gallery-heading">
+            <p class="eyebrow">Photo Gallery</p>
+            <h1>Moments, memories, and milestones.</h1>
+            <p>A collection of snapshots from my engineering journey, projects, and life beyond the screen.</p>
+          </header>
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Er. Aaditya Jha">
+                <img src="me.jpeg" alt="Portrait of Er. Aaditya Jha">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Er. Aaditya Jha</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Officially a Registered Engineer!">
+                <img src="gallery/1.jpeg" alt="Gallery photo 1" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Officially a Registered Engineer!</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Pashupatinath Mandir.">
+                <img src="gallery/2.jpeg" alt="Gallery photo 2" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Pashupatinath Mandir.</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: At NEC">
+                <img src="gallery/3.jpeg" alt="Gallery photo 3" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>At NEC</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Farewell">
+                <img src="gallery/4.jpg" alt="Gallery photo 4" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Farewell</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Convocation">
+                <img src="gallery/5.jpeg" alt="Gallery photo 5" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Convocation</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Convocation">
+                <img src="gallery/6.jpeg" alt="Gallery photo 6" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Convocation</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Worth Every Late Night.">
+                <img src="gallery/7.jpeg" alt="Gallery photo 7" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Worth Every Late Night.</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Made Id!!">
+                <img src="gallery/8.jpeg" alt="Gallery photo 8" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Made Id!!</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Graduating with GOLD!!">
+                <img src="gallery/9.JPG" alt="Gallery photo 9" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Graduating with GOLD!!</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Throwback">
+                <img src="gallery/10.jpg" alt="Gallery photo 10" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Throwback</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <button class="gallery-image-button" type="button" aria-label="View photo full screen: Candid Moments">
+                <img src="gallery/11.JPG" alt="Gallery photo 11" loading="lazy">
+                <span class="gallery-expand-icon"><i class="ri-fullscreen-line" aria-hidden="true"></i></span>
+              </button>
+              <figcaption>Candid Moments</figcaption>
+            </figure>
+          </div>
+          <dialog class="gallery-lightbox" id="galleryLightbox" aria-label="Full-screen photo viewer">
+            <button class="gallery-lightbox-close" type="button" aria-label="Close photo viewer">
+              <i class="ri-close-line" aria-hidden="true"></i>
+            </button>
+            <figure class="gallery-lightbox-content">
+              <img id="galleryLightboxImage" alt="">
+              <figcaption id="galleryLightboxCaption"></figcaption>
+            </figure>
+          </dialog>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>&copy; <span data-current-year>2026</span> <a href="index.html#home">imaadityajha</a>. All rights reserved.</p>
+        <a href="index.html#contact">Get in touch</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="theme.js?v=20261208-footer-year"></script>
+  <script src="page.js?v=20261208-gallery-viewer"></script>
+</body>
+</html>

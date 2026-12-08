@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Er. Suraj Kumar portfolio showcasing completed engineering credentials, web development projects, certifications, and contact details.">
+  <meta name="description" content="Er. Aaditya Jha portfolio showcasing computer engineering, web development projects, certifications, and contact details.">
   <title>Er. Aaditya Jha | Computer Engineer Portfolio</title>
   <link rel="icon" type="image/png" href="Favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260502">
+  <link rel="stylesheet" href="styles.css?v=20261208-dark-theme">
 </head>
 <body>
   <div class="page-shell">
@@ -23,10 +23,16 @@
           <a class="nav-link" href="#education">Education</a>
           <a class="nav-link" href="#skills">Skills</a>
           <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="gallery.html">Gallery</a>
+          <a class="nav-link" href="links.html">Links</a>
           <a class="nav-link" href="#certifications">Certifications</a>
           <a class="nav-link" href="#contact">Contact</a>
         </nav>
         <div class="nav-actions">
+          <button class="button button-ghost theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="true" title="Switch to light mode">
+            <i class="ri-sun-line" aria-hidden="true"></i>
+            <span>Dark mode</span>
+          </button>
           <a class="button button-ghost" href="Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
           <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation">
             <span></span>
@@ -41,6 +47,8 @@
         <a class="mobile-link" href="#education">Education</a>
         <a class="mobile-link" href="#skills">Skills</a>
         <a class="mobile-link" href="#projects">Projects</a>
+        <a class="mobile-link" href="gallery.html">Gallery</a>
+        <a class="mobile-link" href="links.html">Links</a>
         <a class="mobile-link" href="#certifications">Certifications</a>
         <a class="mobile-link" href="#contact">Contact</a>
       </nav>
@@ -237,12 +245,9 @@
               I’m open to job opportunities, internships, freelance work, and collaborative engineering roles where I can
               contribute with strong implementation, fast learning, and steady problem solving.
             </p>
-            <div class="contact-links">
-              <a href="mailto:aadityajha2022@gmail.com"><i class="ri-mail-line"></i>Email</a>
-              <a href="https://www.linkedin.com/in/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-linkedin-line"></i>LinkedIn</a>
-              <a href="https://github.com/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-github-line"></i>GitHub</a>
-              <a href="https://linktr.ee/imaadityajha" target="_blank" rel="noreferrer"><i class="ri-links-line"></i>Reference</a>
-            </div>
+            <a class="button button-secondary contact-links-cta" href="links.html">
+              <i class="ri-links-line" aria-hidden="true"></i>View all contact and social links
+            </a>
           </div>
           <form class="contact-card reveal" id="hireForm">
             <input type="hidden" name="access_key" value="4ee281b3-d447-470c-9ff0-de8bc6212c82">
@@ -270,7 +275,7 @@
 
     <footer class="site-footer">
       <div class="container footer-wrap">
-        <p>&copy; 2026 imaadityajha. All rights reserved.</p>
+        <p>&copy; <span data-current-year>2026</span> <a href="index.html#home">imaadityajha</a>. All rights reserved.</p>
         <p id="dateTime"></p>
       </div>
     </footer>
@@ -296,6 +301,7 @@
     <i class="ri-arrow-up-line"></i>
   </button>
 
-  <script src="script.js?v=20260502"></script>
+  <script src="theme.js?v=20261208-footer-year"></script>
+  <script src="script.js?v=20261130-links"></script>
 </body>
 </html>
